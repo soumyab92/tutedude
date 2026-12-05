@@ -1,0 +1,42 @@
+body {
+  background-color: #8aa0b8;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.head {
+  color: darkblue;
+}
+
+#bglime {
+  background-color: lime;
+}
+
+#bglime span {
+  color: red;
+}
+
+p {
+  color: white;
+}
+
+#para {
+  color: green;
+}
+
+#para span {
+  color: black;
+  font-size: 28px;
+}
+
+ul > li:nth-child(2) a {
+  color: crimson;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+ol li:last-child a {
+  color: purple;
+  font-weight: bold;
+  text-decoration: underline;
+}
