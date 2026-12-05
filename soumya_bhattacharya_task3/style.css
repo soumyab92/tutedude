@@ -1,7 +1,5 @@
 body {
-  background-color: #8aa0b8;
-  font-family: Arial, sans-serif;
-  padding: 20px;
+  background-color: coral;
 }
 
 .head {
@@ -9,7 +7,8 @@ body {
 }
 
 #bglime {
-  background-color: lime;
+  background-color: #7fff7f;
+  font-size: 40px;
 }
 
 #bglime span {
@@ -18,25 +17,40 @@ body {
 
 p {
   color: white;
+  font-size: 20px;
 }
 
 #para {
   color: green;
+  font-size: 16px;
 }
 
-#para span {
+p span {
   color: black;
-  font-size: 28px;
+  font-size: 24px;
 }
 
-ul > li:nth-child(2) a {
-  color: crimson;
-  font-weight: bold;
-  text-decoration: none;
+ul,
+ol {
+  font-size: 12px;
 }
 
-ol li:last-child a {
-  color: purple;
-  font-weight: bold;
-  text-decoration: underline;
+ul {
+  color: white;
+}
+
+a[href*="upskillmafia"] {
+  background-color: yellow;
+}
+
+a[href*="google"] {
+  background-color: blue;
+}
+
+ol li:nth-child(2) {
+  color: blue;
+}
+
+ol li:nth-child(3) {
+  color: red;
 }
