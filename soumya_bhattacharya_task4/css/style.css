@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+}
+
+body {
+  padding: 10vh 25vw;
+}
+
+.image-box {
+  width: 50vw;
+  height: 80vh;
+}
+
+.image-box img {
+  display: block;
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+}
+
+.image-box button {
+  display: block;
+  width: 100%;
+  height: 10vh;
+  border: 1px solid #999;
+  background: linear-gradient(to right, #ffb814, #44d14a);
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 1.5vw;
+  cursor: pointer;
+}
