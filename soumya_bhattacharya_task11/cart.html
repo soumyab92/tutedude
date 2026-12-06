@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Cart — Thala 7</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">Thala <span>7.</span></a>
+    <nav class="menu" aria-label="Main">
+      <a href="index.html" class="">Home</a>
+      <a href="#">About</a>
+      <a href="#">Brands <i class="caret"></i></a>
+      <a href="#">More <i class="caret"></i></a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="Search" aria-label="Search">
+      </label>
+      <a class="cart-btn" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span id="cart-count">4</span>
+      </a>
+      <span class="avatar" aria-label="Profile"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4.5-9 10-9s10 3 10 9z"/></svg></span>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <h1 class="page-title">Shopping Cart</h1>
+  <div class="cart-layout">
+    <section class="cart-left" aria-label="Items in your cart">
+      <table class="cart-table" id="cart-table">
+        <thead><tr><th>Product</th><th>Quantity</th><th>Price</th><th><span style="position:absolute;left:-9999px">Remove</span></th></tr></thead>
+        <tbody>
+        <tr data-row data-price="1334">
+          <td><div class="cart-product"><img src="images/sneaker.svg" alt=""><span>Seven By M.S.Dhoni Hogun Multi-Color</span></div></td>
+          <td><div class="stepper"><span class="step" aria-hidden="true">&minus;</span><b class="qty">2</b><span class="step" aria-hidden="true">+</span></div></td>
+          <td class="line-price">₹2,668</td>
+          <td><a class="remove" href="#" aria-label="Remove Seven By M.S.Dhoni Hogun Multi-Color">&times;</a></td>
+        </tr><tr data-row data-price="1499">
+          <td><div class="cart-product"><img src="images/sneaker.svg" alt=""><span>Seven By M.S.Dhoni Strike Runner</span></div></td>
+          <td><div class="stepper"><span class="step" aria-hidden="true">&minus;</span><b class="qty">1</b><span class="step" aria-hidden="true">+</span></div></td>
+          <td class="line-price">₹1,499</td>
+          <td><a class="remove" href="#" aria-label="Remove Seven By M.S.Dhoni Strike Runner">&times;</a></td>
+        </tr><tr data-row data-price="999">
+          <td><div class="cart-product"><img src="images/sneaker.svg" alt=""><span>Seven By M.S.Dhoni Court Classic</span></div></td>
+          <td><div class="stepper"><span class="step" aria-hidden="true">&minus;</span><b class="qty">1</b><span class="step" aria-hidden="true">+</span></div></td>
+          <td class="line-price">₹999</td>
+          <td><a class="remove" href="#" aria-label="Remove Seven By M.S.Dhoni Court Classic">&times;</a></td>
+        </tr>
+        </tbody>
+      </table>
+      <a class="continue" href="product.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg> Continue Shopping</a>
+    </section>
+
+    <aside class="cart-right" aria-label="Order total">
+      <div class="summary-card" id="summary" data-sub="5166">
+  <label for="coupon">Enter Coupon Code</label>
+  <div class="coupon">
+    <input id="coupon" type="text" placeholder="COUPON CODE" autocomplete="off">
+    <button class="btn btn-blue" id="apply" type="button">Apply Coupon</button>
+  </div>
+  <ul class="totals">
+    <li><span>Sub Total</span><span id="sub">₹5,166</span></li>
+    <li><span>Taxes (if applicable)</span><span id="tax">₹199</span></li>
+    <li><span>Discount</span><span id="disc">₹0</span></li>
+    <li class="grand"><span>Total</span><span id="total">₹5,365</span></li>
+  </ul>
+</div>
+      <div class="pay-wrap">
+        <a class="btn btn-pay" href="checkout.html">Pay Now <span id="pay-total">&nbsp;₹5,365</span></a>
+        <div class="trust">
+  <span class="badge-secure"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z"/></svg>SECURE<br>PAYMENTS</span>
+  <span class="razorpay"><i>/</i>Razorpay</span>
+  <span class="badge-pci">PCI<br>DSS</span>
+</div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+</body>
+</html>
