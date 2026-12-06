@@ -1,0 +1,119 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { position: relative; min-height: 100vh; overflow-x: hidden; font-family: 'Inter', sans-serif; color: #4a5568; background: #fff; }
+a { text-decoration: none; }
+ul { list-style: none; }
+
+/* ---------- Navbar (Flex instead of inline) ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 80px;
+}
+.logo { font-size: 24px; font-weight: 700; }
+.nav-links { display: flex; gap: 24px; }
+.nav-links a { font-size: 14px; color: #4a5568; }
+.username {
+  font-size: 14px;
+  color: #0ea5ff;
+  background: #e8f6ff;
+  padding: 12px 24px;
+  border-radius: 12px;
+}
+
+.nav-right { display: flex; align-items: center; gap: 16px; }
+
+/* Hamburger: hidden by default (desktop/tablet) */
+.menu-btn {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  background: none;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+  position: relative;
+  z-index: 20;
+}
+.menu-btn span { width: 20px; height: 2px; background: #4a5568; }
+
+/* Menu list: absolute, right side, hidden by default */
+.menu-list {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  background: #000;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  z-index: 10;
+}
+.menu-list a { color: #fff; font-size: 16px; }
+
+/* ---------- Hero ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 80px;
+}
+.hero-text { flex: 1; }
+.hero-text h1 { font-size: 44px; line-height: 1.25; font-weight: 700; }
+.hero-text h1 span { color: #0ea5ff; display: block; }
+.hero-text p { margin: 16px 0 36px; font-size: 16px; line-height: 1.6; color: #9aa3af; max-width: 480px; }
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #0ea5ff, #38b6ff);
+  color: #fff;
+  font-weight: 600;
+  padding: 18px 44px;
+  border-radius: 18px;
+}
+.hero-img { flex: 1; display: flex; justify-content: center; }
+.hero-img img { width: 100%; max-width: 440px; height: auto; }
+
+/* ---------- Tablet ---------- */
+@media (max-width: 768px) {
+  .navbar { padding: 16px 40px; }
+  .logo { font-size: 20px; }
+  .nav-links { gap: 16px; }
+  .nav-links a, .username { font-size: 12px; }
+  .username { padding: 10px 18px; }
+
+  .hero { padding: 40px; gap: 24px; }
+  .hero-text h1 { font-size: 30px; }
+  .hero-text p { font-size: 14px; margin-bottom: 28px; }
+  .btn { padding: 14px 32px; font-size: 14px; }
+  .hero-img img { max-width: 280px; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 480px) {
+  .navbar { padding: 14px 20px; }
+  .nav-links { display: none; }
+  .navbar { padding: 14px 20px; }
+  .nav-right { gap: 10px; }
+  .menu-btn { display: flex; }
+
+  /* Pure CSS toggle: show list while the button has focus
+     (also while hovering the list, so link clicks still register) */
+  .menu-btn:focus + .menu-list,
+  .menu-list:hover { display: flex; }
+
+  .hero {
+    flex-direction: column;       /* text on top, image below */
+    align-items: flex-start;
+    padding: 24px 20px 40px;
+    gap: 32px;
+  }
+  .hero-text h1 { font-size: 26px; }
+  .hero-text p { font-size: 13px; max-width: 100%; }
+  .btn { width: 100%; max-width: 280px; text-align: center; }
+  .hero-img { width: 100%; }
+  .hero-img img { max-width: 260px; }
+}
