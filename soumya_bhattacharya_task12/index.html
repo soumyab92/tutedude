@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let p = 50000;  // principal
+        let r = 5;      // rate in percent
+        let n = 1;      // times compounded per year
+        let t = 3;      // years
+
+        let rate = r / 100;
+        let a = p * (1 + rate / n) ** (n * t);
+        let interest = a - p;
+
+        console.log("The compound interest after " + t + " years is: " + interest);
+    </script>
+</body>
+</html>
