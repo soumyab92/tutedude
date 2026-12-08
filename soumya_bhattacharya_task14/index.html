@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num = 153;
+        let n = 5;
+
+        console.log("Number :- " + num);
+
+        // 1. Sum of first n numbers
+        let sum = 0;
+        for (let i = 1; i <= n; i++) {
+            sum = sum + i;
+        }
+        console.log("Sum of first " + n + " numbers: " + sum);
+
+        // 2. Table of n
+        console.log("Table of " + n + ":");
+        for (let i = 1; i <= 10; i++) {
+            console.log(n + " x " + i + " = " + n * i);
+        }
+
+        // 3. Sum of digits
+        let temp = num;
+        let digitSum = 0;
+        while (temp > 0) {
+            digitSum = digitSum + (temp % 10);
+            temp = Math.floor(temp / 10);
+        }
+        console.log("Sum of its digits: " + digitSum);
+
+        // 4. Armstrong check
+        let temp2 = num;
+        let armSum = 0;
+        while (temp2 > 0) {
+            let digit = temp2 % 10;
+            armSum = armSum + digit * digit * digit;
+            temp2 = Math.floor(temp2 / 10);
+        }
+        if (armSum === num) {
+            console.log("Is it an Armstrong number? Yes");
+        } else {
+            console.log("Is it an Armstrong number? No");
+        }
+
+        // 5. Prime check
+        let isPrime = true;
+        if (num < 2) {
+            isPrime = false;
+        }
+        for (let i = 2; i < num; i++) {
+            if (num % i === 0) {
+                isPrime = false;
+                break;
+            }
+        }
+        if (isPrime) {
+            console.log("Is it a prime number? Yes");
+        } else {
+            console.log("Is it a prime number? No");
+        }
+
+        // 6. Factors
+        let factors = "";
+        for (let i = 1; i <= num; i++) {
+            if (num % i === 0) {
+                if (factors !== "") {
+                    factors = factors + ", ";
+                }
+                factors = factors + i;
+            }
+        }
+        console.log("Factors: " + factors);
+    </script>
+</body>
+
+</html>
